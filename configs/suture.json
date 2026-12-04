@@ -1,0 +1,10 @@
+{
+  "L": 512,
+  "delta_l": 0,
+  "delta_r": 38,
+  "eta": 19,
+  "theta": 0.05,
+  "baseline_sec": 60,
+  "g_min": 0.25,
+  "g_max": 4.0
+}

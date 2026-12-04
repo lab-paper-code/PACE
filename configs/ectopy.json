@@ -1,0 +1,16 @@
+{
+  "data_dir": "./data/ectopy",
+  "PATH": "./checkpoints/graft_ectopy",
+  "window_size": 4,
+  "n_epoch": 51,
+  "checkpoint_interval": 2,
+  "T_max": 51,
+  "T_warmup": 2,
+  "nT": 10,
+  "attention_heads": 8,
+  "resume": null,
+  "batch_size": 128,
+  "device": "cuda:0",
+  "device_ids": null,
+  "use_checkpoint": true
+}
